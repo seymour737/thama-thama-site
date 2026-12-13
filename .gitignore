@@ -1,0 +1,6 @@
+# Too big for GitHub and not used by the site (the site plays hero-web.mp4)
+assets/hero.mp4
+
+# Review screenshots and old versions
+Claude outputs/
+_old/
